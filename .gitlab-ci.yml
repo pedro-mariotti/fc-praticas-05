@@ -7,4 +7,5 @@ test-job:
 test-job2:
     stage: test
     script:
-      - echo  "Hello world"
+      - pip install flask
+      - python -m unittest -v tests/appTest.py
