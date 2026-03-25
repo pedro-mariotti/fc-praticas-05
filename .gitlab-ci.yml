@@ -4,6 +4,7 @@ test-job:
     stage: test
     script:
         - echo "This job tests something"
-    stage: test-job2
+test-job2:
+    stage: test
     script:
       - echo  "Hello world"
