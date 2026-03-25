@@ -13,5 +13,6 @@ test-job3:
   stage: test
   script:
     - pip install coverage
+    - pip install flask
     - python -m coverage run -m unittest -v tests/appTest.py
     - python -m coverage report
