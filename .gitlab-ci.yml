@@ -5,7 +5,13 @@ test-job:
     script:
         - echo "This job tests something"
 test-job2:
-    stage: test
+    stage: test 2
     script:
       - pip install flask
       - python -m unittest -v tests/appTest.py
+test-job3:
+  stage: test 3
+  script:
+    - pip install coverage
+    - python -m coverage run -m unittest -v tests/appTest.py
+    - python -m coverage report
